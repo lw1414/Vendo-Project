@@ -4781,10 +4781,6 @@
 		(uuid "007b88b9-25cb-4672-91fc-b991190fba20")
 	)
 	(no_connect
-		(at 360.896 86.9753)
-		(uuid "04f05a71-497e-4c15-bc33-7148ebf5dd18")
-	)
-	(no_connect
 		(at 330.416 97.1353)
 		(uuid "1a0cbd16-a295-415c-a148-e29235dbe8af")
 	)
@@ -5425,6 +5421,16 @@
 			(type default)
 		)
 		(uuid "5ad7efe4-7d1a-4f0f-852b-8245bfad2756")
+	)
+	(wire
+		(pts
+			(xy 365.5517 86.9753) (xy 360.896 86.9753)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bbee190-5ab0-4c72-b659-fb91ba341b31")
 	)
 	(wire
 		(pts
@@ -7119,6 +7125,28 @@
 		(uuid "e6f9c01f-c96f-4fdd-a142-a03e8604fe2d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 76.2159 53.515 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "COIN_IN"
+		(shape input)
+		(at 365.5517 86.9753 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "ed798d45-7e62-4e69-a334-6fd9a019f5d8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 373.8905 86.9753 0)
 			(effects
 				(font
 					(size 1.27 1.27)
